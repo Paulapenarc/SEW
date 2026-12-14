@@ -1,0 +1,55 @@
+<!ELEMENT etapa (nombre, numeroEtapa, longitud, fecha, tiempoGanador, velocidadMedia, desnivel, ciudadSalida, ciudadMeta, 
+                    tipoEtapa, referencias, fotos, videos, sonidos, lugarSalida, lugarMeta, hitos, puntosAnonimos, clasificacionEtapa,
+                     clasificacionGeneral, clasificacionEquipos)>
+
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT numeroEtapa (#PCDATA)>
+<!ELEMENT longitud (#PCDATA)>
+<!ATTLIST longitud unidad CDATA #REQUIRED>
+<!ELEMENT fecha (#PCDATA)>
+<!ELEMENT tiempoGanador (#PCDATA)>
+<!ELEMENT velocidadMedia (#PCDATA)>
+<!ATTLIST velocidadMedia unidad CDATA #REQUIRED>
+<!ELEMENT desnivel (#PCDATA)>
+<!ATTLIST desnivel unidad CDATA #REQUIRED>
+<!ELEMENT ciudadSalida (#PCDATA)>
+<!ELEMENT ciudadMeta (#PCDATA)>
+<!ELEMENT tipoEtapa (#PCDATA)>
+
+<!ELEMENT referencias (referencia+)>
+<!ELEMENT referencia (#PCDATA)>
+<!ELEMENT fotos (foto+)>
+<!ELEMENT foto (#PCDATA)>
+<!ELEMENT videos (video+)>
+<!ELEMENT video (#PCDATA)>
+<!ELEMENT sonidos (sonido+)>
+<!ELEMENT sonido (#PCDATA)>
+
+<!ELEMENT lugarSalida (longitud, latitud, altitud)>
+<!ELEMENT lugarMeta (longitud, latitud, altitud)>
+<!ELEMENT latitud (#PCDATA)>
+<!ATTLIST latitud unidad CDATA #REQUIRED>
+<!ELEMENT altitud (#PCDATA)>
+<!ATTLIST altitud unidad CDATA #REQUIRED>
+
+<!ELEMENT hitos (puertoMontañaPuntuable*, sprint*)>
+<!ELEMENT puertoMontañaPuntuable (longitud, latitud, altitud, distancia)>
+<!ATTLIST puertoMontañaPuntuable tipo CDATA #REQUIRED>
+<!ELEMENT sprint (longitud, latitud, altitud, distancia)>
+<!ATTLIST sprint tipo CDATA #REQUIRED>
+<!ELEMENT distancia (#PCDATA)>
+<!ATTLIST distancia unidad CDATA #REQUIRED>
+
+<!ELEMENT puntosAnonimos (punto+)>
+<!ELEMENT punto (longitud, latitud, altitud, distancia)>
+<!ATTLIST punto nombre CDATA #IMPLIED>
+
+<!ELEMENT clasificacionEtapa (corredor, corredor, corredor)>
+<!ELEMENT clasificacionGeneral (corredor, corredor, corredor)>
+<!ELEMENT clasificacionEquipos (equipoClasificado, equipoClasificado, equipoClasificado)>
+<!ELEMENT corredor (nombreCorredor, equipoCorredor, posicion, diferencia?)>
+<!ELEMENT nombreCorredor (#PCDATA)>
+<!ELEMENT equipoCorredor (#PCDATA)>
+<!ELEMENT posicion (#PCDATA)>
+<!ELEMENT diferencia (#PCDATA)>
+<!ELEMENT equipoClasificado (equipoCorredor, diferencia?)>

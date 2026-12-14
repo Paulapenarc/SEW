@@ -18,6 +18,12 @@
 
     <link href="multimedia/favicon.ico" rel="icon" />
 
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/carrusel.js" defer></script>
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+    <script src="js/noticias.js" defer></script>
+
 </head>
 
 <body>
@@ -25,17 +31,35 @@
         <a href="index.html">
             <h1>LaVuelta2026</h1>
         </a>
+
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+
         <nav>
             <a href="index.html" title="Inicio de la página" aria-current="page">Inicio</a>
             <a href="ciclista.html" title="Información sobre el ciclista">Ciclista</a>
             <a href="equipo.html" title="Información sobre el equipo">Equipo</a>
             <a href="etapa.html" title="Información sobre la etapa">Etapa</a>
             <a href="meteorologia.html" title="Información sobre la meteorología">Meteorología</a>
-            <a href="clasificaciones.html" title="Clasificaciones de la etapa">Clasificaciones</a>
+            <a href="clasificaciones.php" title="Clasificaciones de la etapa">Clasificaciones</a>
             <a href="juegos.html" title="Juego de preguntas sobre la etapa">Juegos</a>
             <a href="ayuda.html" title="Ayuda de la página">Ayuda</a>
         </nav>
     </header>
+
+    <!-- Herramientas -->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda">
+                <img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16" />
+            </label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+        </search>
+
+        <a href="php/admin.php" title="Administrador">
+            <img src="multimedia/admin.png" alt="icono admin" width="16" height="16" />
+            Admin
+        </a>
+    </div>
 
 
     <main>
@@ -45,7 +69,7 @@
     <footer>
         <p>Paula Peña Arcos</p>
         <address>
-            <a href="mailto:UO306725@unoivi.es">UO306725@uniovi.es</a>
+            <a href="mailto:UO306725@uniovi.es">UO306725@uniovi.es</a>
         </address>
     </footer>
 

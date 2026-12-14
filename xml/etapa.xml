@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE etapa SYSTEM "etapa.dtd">
+
+<etapa>
+    <nombre>Carrefour Granada a Granada</nombre>
+    <numeroEtapa>21</numeroEtapa>
+    <longitud unidad = "km">112</longitud>
+    <fecha>Domingo, 13 de Septiembre</fecha>
+    <tiempoGanador>02h 54' 08''</tiempoGanador>
+    <velocidadMedia unidad = "km/h">38.6</velocidadMedia>
+    <desnivel unidad = "m">1217</desnivel>
+    <ciudadSalida>Granada</ciudadSalida>
+    <ciudadMeta>Granada</ciudadMeta>
+    <tipoEtapa>Llana</tipoEtapa>
+
+    <referencias>
+        <referencia>https://www.campusvirtual.uniovi.es/pluginfile.php/629035/mod_folder/content/0/libro-de-ruta-interactivo-lv26.pdf</referencia>
+        <referencia>https://www.lavuelta.es/es</referencia>
+        <referencia>https://www.lavuelta.es/es/etapa-21/imagen-galeria</referencia>
+    </referencias>
+
+    <fotos>
+        <foto>Recorrido.jpeg</foto>
+        <foto>Ganador.jpeg</foto>
+        <foto>Etapa21.jpeg</foto>
+    </fotos>
+
+    <videos>
+        <video>Video21.mp4</video>
+    </videos>
+
+    <sonidos>
+        <sonido>AudioConqueringTheFinale.mp3</sonido>
+    </sonidos>
+
+    <lugarSalida>
+        <longitud unidad = "grados">-3.6052404692275544</longitud>
+        <latitud unidad = "grados">37.15227571095228</latitud>
+        <altitud unidad = "m">700</altitud>
+    </lugarSalida>
+
+    <lugarMeta>
+        <longitud unidad = "grados">-3.596175473018147</longitud>
+        <latitud unidad = "grados">37.16788464016697</latitud>
+        <altitud unidad = "m">750</altitud>
+    </lugarMeta>
+
+    <hitos>
+        <sprint tipo = "intermedio">
+            <longitud unidad="grados"></longitud>
+            <latitud unidad="grados"></latitud>
+            <altitud unidad="m"></altitud>
+            <distancia unidad="km">92.4</distancia>
+        </sprint>
+    </hitos>
+
+    <puntosAnonimos>
+        <punto>
+            <longitud unidad="grados">-3.612505000</longitud>
+            <latitud unidad="grados">37.151180000</latitud>
+            <altitud unidad="m">664.8</altitud>
+            <distancia unidad="km">0</distancia>
+        </punto>
+        <punto>
+            <longitud unidad="grados">-3.600725000</longitud>
+            <latitud unidad="grados">37.111070000</latitud>
+            <altitud unidad="m">770.3</altitud>
+            <distancia unidad="km">20.007</distancia>
+        </punto>
+        <punto>
+            <longitud unidad="grados">-3.656109000</longitud>
+            <latitud unidad="grados">37.133533000</latitud>
+            <altitud unidad="m">675.8</altitud>
+            <distancia unidad="km">40.129</distancia>
+        </punto>
+        <punto>
+        <longitud unidad="grados">-3.670027000</longitud>
+        <latitud unidad="grados">37.205906000</latitud>
+        <altitud unidad="m">602.5</altitud>
+        <distancia unidad="km">60.616</distancia>
+    </punto>
+    <punto>
+        <longitud unidad="grados">-3.609767000</longitud>
+        <latitud unidad="grados">37.176695000</latitud>
+        <altitud unidad="m">667.4</altitud>
+        <distancia unidad="km">80.039</distancia>
+    </punto>
+    <punto>
+        <longitud unidad="grados">-3.591632000</longitud>
+        <latitud unidad="grados">37.168465000</latitud>
+        <altitud unidad="m">672.8</altitud>
+        <distancia unidad="km">99.983</distancia>
+    </punto>
+    <punto>
+        <longitud unidad="grados">-3.593639000</longitud>
+        <latitud unidad="grados">37.169804000</latitud>
+        <altitud unidad="m">669.6</altitud>
+        <distancia unidad="km">114.084</distancia>
+    </punto>
+    </puntosAnonimos>
+
+    <clasificacionEtapa>
+        <corredor>
+            <nombreCorredor>Tobias Johannessen</nombreCorredor>
+            <equipoCorredor>UNO-X MOBILITY</equipoCorredor>
+            <posicion>1</posicion>
+        </corredor>
+        <corredor>
+            <nombreCorredor>Alessandro Romele</nombreCorredor>
+            <equipoCorredor>XDS ASTANA TEAM</equipoCorredor>
+            <posicion>2</posicion>
+            <diferencia>0</diferencia>
+        </corredor>
+        <corredor>
+            <nombreCorredor>Ramses Debruyne</nombreCorredor>
+            <equipoCorredor>ALPECIN-PREMIER TECH</equipoCorredor>
+            <posicion>3</posicion>
+            <diferencia>0</diferencia>
+        </corredor>
+    </clasificacionEtapa>
+
+    <clasificacionGeneral>
+        <corredor>
+            <nombreCorredor>Enric Mas</nombreCorredor>
+            <equipoCorredor>MOVISTAR TEAM</equipoCorredor>
+            <posicion>1</posicion>
+        </corredor>
+        <corredor>
+            <nombreCorredor>Primoz Roglic</nombreCorredor>
+            <equipoCorredor>RED BULL - BORA - HANSGROHE</equipoCorredor>
+            <posicion>2</posicion>
+            <diferencia>00h 02' 15''</diferencia>
+        </corredor>
+        <corredor>
+            <nombreCorredor>Félix Gall</nombreCorredor>
+            <equipoCorredor>DECATHLON CMA CGM TEAM</equipoCorredor>
+            <posicion>3</posicion>
+            <diferencia>00h 02' 44''</diferencia>
+        </corredor>
+    </clasificacionGeneral>
+
+    <clasificacionEquipos>
+        <equipoClasificado>
+            <equipoCorredor>DECATHLON CMA CGM TEAM</equipoCorredor>
+        </equipoClasificado>
+        <equipoClasificado>
+             <equipoCorredor>XDS ASTANA TEAM</equipoCorredor>
+             <diferencia>00h 38' 00''</diferencia>
+        </equipoClasificado>
+        <equipoClasificado>
+            <equipoCorredor>BAHRAIN VICTORIOUS</equipoCorredor>
+            <diferencia>00h 54' 46''</diferencia>
+        </equipoClasificado>
+    </clasificacionEquipos>
+
+
+</etapa>

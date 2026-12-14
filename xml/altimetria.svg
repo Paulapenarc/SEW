@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="2.0" viewBox="0 0 900 600" width="640" height="427">
+  <line x1="60" y1="340" x2="840" y2="340" stroke="black" stroke-width="2" />
+  <line x1="60" y1="60" x2="60" y2="340" stroke="black" stroke-width="2" />
+  <polyline points="60.0,195.0 60.0,235.7 94.3,247.1 128.4,231.7 196.8,113.8 231.1,83.1 265.4,60.0 299.6,151.3 332.6,218.7 402.1,307.9 436.3,340.0 470.6,311.4 504.8,241.5 538.5,210.4 607.2,232.7 641.5,111.3 675.3,224.7 691.7,229.6 709.5,137.5 743.6,226.5 812.1,217.4 825.8,137.3 840.0,230.1 840.0,340 60.0,340" stroke="red" fill="#ffcccc" stroke-width="2" />
+  <text x="60.0" y="360" style="none" font-family="Verdana" font-size="12">0</text>
+  <text x="128.4" y="360" style="none" font-family="Verdana" font-size="12">10</text>
+  <text x="196.7" y="360" style="none" font-family="Verdana" font-size="12">20</text>
+  <text x="265.1" y="360" style="none" font-family="Verdana" font-size="12">30</text>
+  <text x="333.5" y="360" style="none" font-family="Verdana" font-size="12">40</text>
+  <text x="401.9" y="360" style="none" font-family="Verdana" font-size="12">50</text>
+  <text x="470.2" y="360" style="none" font-family="Verdana" font-size="12">60</text>
+  <text x="538.6" y="360" style="none" font-family="Verdana" font-size="12">70</text>
+  <text x="607.0" y="360" style="none" font-family="Verdana" font-size="12">80</text>
+  <text x="675.3" y="360" style="none" font-family="Verdana" font-size="12">90</text>
+  <text x="743.7" y="360" style="none" font-family="Verdana" font-size="12">100</text>
+  <text x="812.1" y="360" style="none" font-family="Verdana" font-size="12">110</text>
+  <text x="60.0" y="375" style="writing-mode: tb; glyph-orientation-vertical: 0;" font-family="Verdana" font-size="12">Granada</text>
+  <text x="691.7" y="375" style="writing-mode: tb; glyph-orientation-vertical: 0;" font-family="Verdana" font-size="12">Sprint intermedio</text>
+  <text x="825.8" y="375" style="writing-mode: tb; glyph-orientation-vertical: 0;" font-family="Verdana" font-size="12">Granada</text>
+</svg>

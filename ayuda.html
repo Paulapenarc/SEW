@@ -18,6 +18,9 @@
 
     <link href="multimedia/favicon.ico" rel="icon" />
 
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+
 </head>
 
 <body>
@@ -26,17 +29,35 @@
             <h1>LaVuelta2026</h1>
         </a>
 
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+
         <nav>
             <a href="index.html" title="Inicio de la página">Inicio</a>
             <a href="ciclista.html" title="Información sobre el ciclista">Ciclista</a>
             <a href="equipo.html" title="Información sobre el equipo">Equipo</a>
             <a href="etapa.html" title="Información sobre la etapa">Etapa</a>
             <a href="meteorologia.html" title="Información sobre la meteorología">Meteorología</a>
-            <a href="clasificaciones.html" title="Clasificaciones de la etapa">Clasificaciones</a>
+            <a href="clasificaciones.php" title="Clasificaciones de la etapa">Clasificaciones</a>
             <a href="juegos.html" title="Juego de preguntas sobre la etapa">Juegos</a>
             <a href="ayuda.html" title="Ayuda de la página" aria-current="page">Ayuda</a>
         </nav>
     </header>
+
+    <!-- Herramientas -->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda">
+                <img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16" />
+            </label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+        </search>
+
+        <a href="php/admin.php" title="Administrador">
+            <img src="multimedia/admin.png" alt="icono admin" width="16" height="16" />
+            Admin
+        </a>
+    </div>
+
 
     <nav aria-label="migas">
         <ol>
@@ -51,52 +72,57 @@
 
         <section>
             <h3>Inicio</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
-                labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
-                laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
-                voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
-                proident, sunt in culpa qui officia deserunt mollit anim id est laborum. </p>
-
+            <p>En la sección de inicio de laVuelta 2026 se pueden observar instantáneas de la carrera, así como algunos
+                titulares de noticias sobre el equipo Kern Pharma en la carrera. Para acceder a la noticia completa,
+                podrás acceder al enlace indexado en cada noticia.</p>
+        </section>
+        <section>
             <h3>Ciclista</h3>
             <p>En este apartado se muestra información sobre Iván Ramiro Sosa, ciclista de la vuelta 2026.
                 Encontrarás sus datos personales, así como los datos de los equipos en los que ha estado, y sus
                 resultados en la temporada 2025.
                 En el apartado de multimedia encontrarás un vídeo sobre la presentación del equipo Kern Pharma, así como
                 un audio sobre su trayectoria.
-
+        </section>
+        <section>
             <h3>Equipo</h3>
-            <p>Esta página está dedicada a la plantilla de ciclistas del equipo Kern Pharma. En el aprtado de alineación
-                encontrarás una tarjeta individual por cada uno de los ocho ciclistas, con información general sobre
-                cada uno.</p>
-
+            <p>Esta página está dedicada a la plantilla de ciclistas del equipo Kern Pharma. Contiene información sobre
+                el equipo y un enlace a su
+                su página en LaVuelta2026. En el aprtado de alineación encontrarás una tarjeta individual por cada uno
+                de los ocho ciclistas,
+                con información general sobre cada uno.</p>
+        </section>
+        <section>
             <h3>Etapa</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
-                labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
-                laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
-                voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
-                proident, sunt in culpa qui officia deserunt mollit anim id est laborum. </p>
-
-            <h3>Meteorologia</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
-                labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
-                laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
-                voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
-                proident, sunt in culpa qui officia deserunt mollit anim id est laborum. </p>
-
+            <p>En esta sección puedes ver infromación sobre una etapa de la carrera seleccionando el archivo xml
+                asociado.</p>
+            <p>Una vez subido el archivo, se mostrarán los datos de la etapa, enlaces a las referencias
+                asocidas, las clasificaciones de la etapa, archivos multimedia y la altimetría de dicha etapa. Además,
+                podrás ver un mapa dinámico con la ruta de la etapa y un marcador en el punto de inicio.
+            </p>
+        </section>
+        <section>
+            <h3>Meteorología</h3>
+            <p>Aquí encontrarás información sobre la ciudad en la que tiene lugar la etapa 21 de la vuelta. Podrás
+                consultar las coordenadar de Granada, así como su población. </p>
+        </section>
+        <section>
             <h3>Clasificaciones</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
-                labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
-                laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
-                voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
-                proident, sunt in culpa qui officia deserunt mollit anim id est laborum. </p>
-
+            <p>En esta sección se muestran las clasificaciones oficiales de La Vuelta 2026 tras la disputa de la
+                etapa 21, Granada - Granada. Los datos se obtienen de la base de datos del proyecto.</p>
+            <p>Encontrarás tres clasificaciones: la clasificación individual de la etapa, la clasificación general
+                individual, que suma los tiempos de todas las etapas teniendo en cuenta las bonificaciones y
+                penalizaciones, y la clasificación general por equipos, que suma los tres mejores tiempos de cada
+                equipo en cada etapa.</p>
+        </section>
+        <section>
             <h3>Juegos</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
-                labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
-                laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
-                voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
-                proident, sunt in culpa qui officia deserunt mollit anim id est laborum. </p>
-
+            <p>En este apartado puedes poner a prueba tus conocimientos sobre la etapa 21 de La Vuelta 2026, Carrefour
+                Granada a Granada.
+                Contiene un formulario con preguntas variadas y una pregunta de respuesta libre para describir la etapa.
+                Responde a las preguntas y pulsa el botón "Enviar respuestas".</p>
+        </section>
+        <section>
             <h3>Ayuda</h3>
             <p>Documento con información sobre la página web. Contiene un apartado para cada sección de la página web.
             </p>
@@ -108,7 +134,7 @@
     <footer>
         <p>Paula Peña Arcos</p>
         <address>
-            <a href="mailto:UO306725@unoivi.es">UO306725@uniovi.es</a>
+            <a href="mailto:UO306725@uniovi.es">UO306725@uniovi.es</a>
         </address>
     </footer>
 

@@ -14,7 +14,7 @@
  - Color principal: #78455F (Ciruela)
      o Contraste de 7.45:1 con color blanco #FFFFFF (AAA) - Combinación válida
      o Contraste de 2.81:1 con color negro #000000 (NO CONTRASTA) - Se descarta
-     o Contraste de 2:78:1 con color secundario #82AA55 (NO CONTRASTA) - Se descarta
+     o Contraste de 2.78:1 con color secundario #82AA55 (NO CONTRASTA) - Se descarta
 
    - Color secundario: #82AA55 (Verde)
      o Contraste de 7.83:1 con color negro #000000 (AAA) - Combinación válida
@@ -28,6 +28,7 @@
  */
 
 
+ /* Especificidad: 010 */
 :root {
   --color-principal: #78455F;
   --color-secundario: #82AA55;
@@ -59,8 +60,7 @@ footer a {
 
 /* Especificidad: 002 */
 header h1 {
-  color: var(--color-blanco)
-    /* ADV: color-principal de fondo heredado de body */
+  color: var(--color-blanco); /* ADV: color principal de fondo heredado de header */
 }
 
 /* Especificidad: 001, 001, 001, 001, 001 */
@@ -69,8 +69,7 @@ h3,
 h4,
 h5,
 h6 {
-  color: var(--color-principal);
-  /* ADV: color-principal de fondo heredado de body */
+  color: var(--color-principal); /* ADV: color blanco de fondo heredado de body */
 }
 
 /* Especificidad: 010 */
@@ -79,8 +78,8 @@ h6 {
   color: var(--color-principal)
 }
 
-/* Especificidad: 003 */
-header+nav>ol {
+/* Especificidad: 004 */
+div:has(search)+nav>ol {
   list-style: none;
   font-size: 0.85em;
   padding: 0;
@@ -127,17 +126,22 @@ table {
 th,
 td {
   padding: 0.5em 1em;
-  border-bottom: 1px solid #ccc;
+  border-bottom: 0.1em solid var(--color-negro);
   text-align: left;
 }
 
 /*Especificidad: 001*/
 th {
-  border-bottom: 2px solid #333;
+  border-bottom: 0.15em solid var(--color-negro);
 }
 
-/*Especificidad: 003, 003*/
+/*Especificidad: 011, 011*/
 td:last-child,
 th:last-child {
   text-align: right;
+}
+
+/*Especificidad: 011*/
+input[type="search"] {
+    border: none;
 }

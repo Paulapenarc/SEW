@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+<etapa xmlns="http://www.uniovi.es"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="http://www.uniovi.es etapa.xsd">
+    <nombre>Carrefour Granada a Granada</nombre>
+    <numeroEtapa>21</numeroEtapa>
+    <longitud unidad = "km">112</longitud>
+    <fecha>2026-09-12</fecha>
+    <tiempoGanador>P0Y0M0DT2H54M8S</tiempoGanador> <!-- 02h 54' 08'' -->
+    <velocidadMedia unidad = "km/h">38.6</velocidadMedia>
+    <desnivel unidad = "m">1217</desnivel>
+    <ciudadSalida>Granada</ciudadSalida>
+    <ciudadMeta>Granada</ciudadMeta>
+    <tipoEtapa>llana</tipoEtapa>
+
+    <referencias>
+        <referencia>https://www.campusvirtual.uniovi.es/pluginfile.php/629035/mod_folder/content/0/libro-de-ruta-interactivo-lv26.pdf</referencia>
+        <referencia>https://www.lavuelta.es/es</referencia>
+        <referencia>https://www.lavuelta.es/es/etapa-21/imagen-galeria</referencia>
+    </referencias>
+
+    <fotos>
+        <foto>multimedia/Recorrido.jpeg</foto>
+        <foto>multimedia/Ganador.jpeg</foto>
+        <foto>multimedia/Etapa21.jpeg</foto>
+    </fotos>
+
+    <videos>
+        <video>multimedia/Video21.mp4</video>
+    </videos>
+
+    <sonidos>
+        <sonido>multimedia/AudioConqueringTheFinale.mp3</sonido>
+    </sonidos>
+
+    <lugarSalida>
+        <longitud unidad = "grados">-3.6052404692275544</longitud>
+        <latitud unidad = "grados">37.15227571095228</latitud>
+        <altitud unidad = "m">700</altitud>
+    </lugarSalida>
+
+    <lugarMeta>
+        <longitud unidad = "grados">-3.596175473018147</longitud>
+        <latitud unidad = "grados">37.16788464016697</latitud>
+        <altitud unidad = "m">750</altitud>
+    </lugarMeta>
+
+    <hitos>
+        <sprint tipo = "intermedio">
+            <longitud unidad="grados">-3.605395</longitud>
+            <latitud unidad="grados">37.169504</latitud>
+            <altitud unidad="m">670.1</altitud>
+            <distancia unidad="km">92.4</distancia>
+        </sprint>
+    </hitos>
+
+    <puntosAnonimos>
+    <punto>
+        <longitud unidad="grados">-3.612505</longitud>
+        <latitud unidad="grados">37.151180</latitud>
+        <altitud unidad="m">664.8</altitud>
+        <distancia unidad="km">0.000</distancia>
+    </punto>
+    <punto>
+        <longitud unidad="grados">-3.651855</longitud>
+        <latitud unidad="grados">37.148011</latitud>
+        <altitud unidad="m">654.9</altitud>
+        <distancia unidad="km">5.023</distancia>
+    </punto>
+    <punto>
+        <longitud unidad="grados">-3.609022</longitud>
+        <latitud unidad="grados">37.146291</latitud>
+        <altitud unidad="m">668.3</altitud>
+        <distancia unidad="km">10.003</distancia>
+    </punto>
+    <punto>
+        <longitud unidad="grados">-3.600725</longitud>
+        <latitud unidad="grados">37.111070</latitud>
+        <altitud unidad="m">770.3</altitud>
+        <distancia unidad="km">20.007</distancia>
+    </punto>
+    <punto>
+        <longitud unidad="grados">-3.603469</longitud>
+        <latitud unidad="grados">37.105776</latitud>
+        <altitud unidad="m">796.9</altitud>
+        <distancia unidad="km">25.028</distancia>
+    </punto>
+    <punto>
+        <longitud unidad="grados">-3.616049</longitud>
+        <latitud unidad="grados">37.085743</latitud>
+        <altitud unidad="m">816.9</altitud>
+        <distancia unidad="km">30.040</distancia>
+    </punto>
+    <punto>
+        <longitud unidad="grados">-3.646781</longitud>
+        <latitud unidad="grados">37.099817</latitud>
+        <altitud unidad="m">737.9</altitud>
+        <distancia unidad="km">35.048</distancia>
+    </punto>
+    <punto>
+        <longitud unidad="grados">-3.653896</longitud>
+        <latitud unidad="grados">37.132121</latitud>
+        <altitud unidad="m">679.5</altitud>
+        <distancia unidad="km">39.877</distancia>
+    </punto>
+    <punto>
+        <longitud unidad="grados">-3.695695</longitud>
+        <latitud unidad="grados">37.174321</latitud>
+        <altitud unidad="m">602.3</altitud>
+        <distancia unidad="km">50.033</distancia>
+    </punto>
+    <punto>
+        <longitud unidad="grados">-3.715937</longitud>
+        <latitud unidad="grados">37.201590</latitud>
+        <altitud unidad="m">574.5</altitud>
+        <distancia unidad="km">55.043</distancia>
+    </punto>
+    <punto>
+        <longitud unidad="grados">-3.675624</longitud>
+        <latitud unidad="grados">37.208248</latitud>
+        <altitud unidad="m">599.3</altitud>
+        <distancia unidad="km">60.048</distancia>
+    </punto>
+    <punto>
+        <longitud unidad="grados">-3.626579</longitud>
+        <latitud unidad="grados">37.194238</latitud>
+        <altitud unidad="m">659.8</altitud>
+        <distancia unidad="km">65.055</distancia>
+    </punto>
+    <punto>
+        <longitud unidad="grados">-3.599482</longitud>
+        <latitud unidad="grados">37.173649</latitud>
+        <altitud unidad="m">686.7</altitud>
+        <distancia unidad="km">69.982</distancia>
+    </punto>
+    <punto>
+        <longitud unidad="grados">-3.609767</longitud>
+        <latitud unidad="grados">37.176695</latitud>
+        <altitud unidad="m">667.4</altitud>
+        <distancia unidad="km">80.039</distancia>
+    </punto>
+    <punto>
+        <longitud unidad="grados">-3.586967</longitud>
+        <latitud unidad="grados">37.174176</latitud>
+        <altitud unidad="m">772.5</altitud>
+        <distancia unidad="km">85.044</distancia>
+    </punto>
+    <punto>
+        <longitud unidad="grados">-3.590868</longitud>
+        <latitud unidad="grados">37.167960</latitud>
+        <altitud unidad="m">674.3</altitud>
+        <distancia unidad="km">89.997</distancia>
+    </punto>
+    <punto>
+        <longitud unidad="grados">-3.589884</longitud>
+        <latitud unidad="grados">37.174204</latitud>
+        <altitud unidad="m">749.8</altitud>
+        <distancia unidad="km">94.998</distancia>
+    </punto>
+    <punto>
+        <longitud unidad="grados">-3.591620</longitud>
+        <latitud unidad="grados">37.168457</latitud>
+        <altitud unidad="m">672.8</altitud>
+        <distancia unidad="km">99.981</distancia>
+    </punto>
+    <punto>
+        <longitud unidad="grados">-3.587604</longitud>
+        <latitud unidad="grados">37.167234</latitud>
+        <altitud unidad="m">680.6</altitud>
+        <distancia unidad="km">110.004</distancia>
+    </punto>
+    <punto>
+        <longitud unidad="grados">-3.593639</longitud>
+        <latitud unidad="grados">37.169804</latitud>
+        <altitud unidad="m">669.6</altitud>
+        <distancia unidad="km">114.084</distancia>
+    </punto>
+</puntosAnonimos>
+
+    <clasificacionEtapa>
+        <corredor>
+            <nombreCorredor>Tobias Johannessen</nombreCorredor>
+            <equipoCorredor>UNO-X MOBILITY</equipoCorredor>
+            <posicion>1</posicion>
+        </corredor>
+        <corredor>
+            <nombreCorredor>Alessandro Romele</nombreCorredor>
+            <equipoCorredor>XDS ASTANA TEAM</equipoCorredor>
+            <posicion>2</posicion>
+            <diferencia>PT0S</diferencia>
+        </corredor>
+        <corredor>
+            <nombreCorredor>Ramses Debruyne</nombreCorredor>
+            <equipoCorredor>ALPECIN-PREMIER TECH</equipoCorredor>
+            <posicion>3</posicion>
+            <diferencia>PT0S</diferencia>
+        </corredor>
+    </clasificacionEtapa>
+
+    <clasificacionGeneral>
+        <corredor>
+            <nombreCorredor>Enric Mas</nombreCorredor>
+            <equipoCorredor>MOVISTAR TEAM</equipoCorredor>
+            <posicion>1</posicion>
+        </corredor>
+        <corredor>
+            <nombreCorredor>Primoz Roglic</nombreCorredor>
+            <equipoCorredor>RED BULL - BORA - HANSGROHE</equipoCorredor>
+            <posicion>2</posicion>
+            <diferencia>P0Y0M0DT0H2M15S</diferencia> <!-- 00h 02' 15'' -->
+        </corredor>
+        <corredor>
+            <nombreCorredor>Félix Gall</nombreCorredor>
+            <equipoCorredor>DECATHLON CMA CGM TEAM</equipoCorredor>
+            <posicion>3</posicion>
+            <diferencia>P0Y0M0DT0H2M44S</diferencia> <!-- 00h 02' 44'' -->
+        </corredor>
+    </clasificacionGeneral>
+
+    <clasificacionEquipos>
+        <equipoClasificado>
+            <equipoCorredor>DECATHLON CMA CGM TEAM</equipoCorredor>
+        </equipoClasificado>
+        <equipoClasificado>
+             <equipoCorredor>XDS ASTANA TEAM</equipoCorredor>
+             <diferencia>P0Y0M0DT0H38M0S</diferencia> <!-- 00h 38' 00'' -->
+        </equipoClasificado>
+        <equipoClasificado>
+            <equipoCorredor>BAHRAIN VICTORIOUS</equipoCorredor>
+            <diferencia>P0Y0M0DT0H54M46S</diferencia> <!-- 00h 54' 46'' -->
+        </equipoClasificado>
+    </clasificacionEquipos>
+
+
+</etapa>
