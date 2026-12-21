@@ -109,11 +109,6 @@ header>button {
     display: none;
 }
 
-/*Especificidad: 001*/
-search {
-    border: 0.1em solid var(--color-principal);
-}
-
 /*Especificidad: 002*/
 div:has(search) {
     grid-area: herramientas;
@@ -121,12 +116,8 @@ div:has(search) {
     justify-self: end;
     padding: 0.25em 0.5em;
     margin: 0.5em 1em;
+    gap: 1.5em;
 }
-
-div > a{
-    /* margen!*/
-}
-
 
 /* Especificidad: 003 */
 main>section>div {
@@ -166,14 +157,12 @@ main>section>div {
 
     /*Especificidad: 002*/
     section:has(article) {
-        grid-template-columns: repeat(2, 1fr);
-        /*ADVERTENCIA: redefinición de la propiedad con valor original repeat(4, 1fr) */
+        grid-template-columns: repeat(2, 1fr); /*ADVERTENCIA: redefinición de la propiedad con valor original repeat(4, 1fr) */
     }
 
     /*Especificidad: 002*/
     header>button {
-        display: block;
-        /*ADVERTENCIA: redefinición de la propiedad con valor original none */
+        display: block; /*ADVERTENCIA: redefinición de la propiedad con valor original none */
         margin-bottom: 0.5em;
     }
 
@@ -183,39 +172,14 @@ main>section>div {
 @media screen and (max-width: 768px) {
 
     /*Especificidad: 002*/
-    header nav {
-        display: none;
-        /*ADVERTENCIA: redefinición de la propiedad con valor original none */
-    }
-
-    /*Especificidad: 012*/
-    header nav.abierto {
-        display: flex;
-        /*ADVERTENCIA: redefinición de la propiedad con valor original flex */
-        flex-direction: column;
-        /*ADVERTENCIA: redefinición de la propiedad con valor original column */
-        gap: 0.5em;
-        /*ADVERTENCIA: redefinición de la propiedad con valor original 0.5em */
-    }
-
-    /*Especificidad: 002*/
     section:has(article) {
-        grid-template-columns: 1fr;
-        /*ADVERTENCIA: redefinición de la propiedad con valor original repeat(2, 1fr) */
+        grid-template-columns: 1fr; /*ADVERTENCIA: redefinición de la propiedad con valor original repeat(2, 1fr) */
     }
 
     /* Especificidad: 001, 001 */
     video,
     audio {
         max-width: 100%;
-    }
-
-    /*Especificidad: 002*/
-    header>button {
-        display: block;
-        /*ADVERTENCIA: redefinición de la propiedad con valor original block */
-        margin-bottom: 0.5em;
-        /*ADVERTENCIA: redefinición de la propiedad con valor original 0.5em */
     }
 
     /*Especificidad: 003*/
@@ -226,10 +190,8 @@ main>section>div {
 
     /*Especificidad: 003*/
     main>section>div {
-        width: 100%;
-        /*ADVERTENCIA: redefinición de la propiedad con valor original 80% */
-        height: 20em;
-        /*ADVERTENCIA: redefinición de la propiedad con valor original 25em */
+        width: 100%; /*ADVERTENCIA: redefinición de la propiedad con valor original 80% */
+        height: 20em; /*ADVERTENCIA: redefinición de la propiedad con valor original 25em */
     }
 
 }

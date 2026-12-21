@@ -39,6 +39,22 @@ class Buscador {
                     return marca;
                 }));
             });
+
+            // Para mostrar mensaje de los resultados encontrados.
+            const encontrados = document.querySelectorAll("mark").length;
+            const mensaje = document.createElement("p");
+            if (encontrados > 0) {
+                mensaje.textContent = "Se han encontrado " + encontrados + " resultados";
+            } else {
+                mensaje.textContent = "No se han encontrado resultados";
+            }
+            document.querySelector("search").append(mensaje);
+
+            // Ir al primer resultado
+            const primero = document.querySelector("mark");
+            if (primero) {
+                primero.scrollIntoView();
+            }
         }
     }
 
@@ -46,6 +62,11 @@ class Buscador {
         document.querySelectorAll("mark").forEach(marca => {
             marca.replaceWith(document.createTextNode(marca.textContent));
         });
+
+        // Borrar mensaje
+        const anterior = document.querySelector("search > p");
+        if (anterior) anterior.remove();
+
         document.body.normalize();
     }
 }

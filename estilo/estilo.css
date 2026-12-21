@@ -53,8 +53,7 @@ footer {
 /* Especificidad: 002, 002 */
 header a,
 footer a {
-  color: var(--color-blanco);
-  /* ADV: color-principal de fondo heredado de header y footer */
+  color: var(--color-blanco); /* ADV: color-principal de fondo heredado de header y footer */
   text-decoration-line: none;
 }
 
@@ -76,6 +75,20 @@ h6 {
 [aria-current="page"] {
   background-color: var(--color-blanco);
   color: var(--color-principal)
+}
+
+/* Especificidad: 003 */
+header nav a{
+  display:inline-block;
+  padding: 0.5em 1em;
+  font-size: 1.1em;
+}
+
+/* Especificidad: 012, 012 */
+header nav a:hover,
+header nav a:focus {
+  background-color: var(--color-secundario);
+  color: var(--color-negro);
 }
 
 /* Especificidad: 004 */
@@ -126,7 +139,6 @@ table {
 th,
 td {
   padding: 0.5em 1em;
-  border-bottom: 0.1em solid var(--color-negro);
   text-align: left;
 }
 
@@ -134,6 +146,12 @@ td {
 th {
   border-bottom: 0.15em solid var(--color-negro);
 }
+
+/*Especificidad: 001*/
+td {
+  border-bottom: 0.1em solid var(--color-negro);
+}
+
 
 /*Especificidad: 011, 011*/
 td:last-child,
@@ -144,4 +162,30 @@ th:last-child {
 /*Especificidad: 011*/
 input[type="search"] {
     border: none;
+}
+
+/*Especificidad: 001*/
+search {
+    border: 0.1em solid var(--color-principal);
+}
+
+/* Especificidad: 001 */
+mark {
+  background-color: var(--color-secundario);
+  color: var(--color-negro);
+}
+
+/* Especificidad: 003 */
+search>p {
+  margin: 0;
+}
+
+/* Especificidad: 012 */
+div:has(search)>a {
+  color: var(--color-principal);
+}
+
+/* Especificidad: 013 */
+div:has(search)+nav a {
+  color: var(--color-principal);
 }
