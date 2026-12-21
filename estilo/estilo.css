@@ -84,7 +84,7 @@ header nav a{
   font-size: 1.1em;
 }
 
-/* Especificidad: 012, 012 */
+/* Especificidad: 013, 013 */
 header nav a:hover,
 header nav a:focus {
   background-color: var(--color-secundario);
@@ -175,17 +175,17 @@ mark {
   color: var(--color-negro);
 }
 
-/* Especificidad: 003 */
+/* Especificidad: 002 */
 search>p {
   margin: 0;
 }
 
-/* Especificidad: 012 */
+/* Especificidad: 003 */
 div:has(search)>a {
-  color: var(--color-principal);
+  color: var(--color-principal); /* ADV: color de fondo heredado de body */
 }
 
 /* Especificidad: 013 */
 div:has(search)+nav a {
-  color: var(--color-principal);
+  color: var(--color-principal); /* ADV: color de fondo heredado de body */
 }
